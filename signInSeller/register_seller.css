@@ -1,0 +1,21 @@
+/* register_seller.css - styling with navbar space */
+body {
+  background: linear-gradient(180deg, #f7fbf7 0%, #ffffff 100%);
+  font-family: system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial;
+  min-height: 100vh;
+  display: block;
+  padding-top: 1rem;
+  padding-bottom: 2.5rem;
+}
+
+.navbar-brand { font-weight: 600; }
+
+.card {
+  border-radius: 12px;
+}
+
+#alertArea .alert {
+  margin-bottom: 1rem;
+}
+
+footer { margin-top: 2rem; }

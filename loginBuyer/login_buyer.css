@@ -1,0 +1,13 @@
+/* login_buyer.css */
+body {
+  background: linear-gradient(180deg,#f0f6ff,#ffffff);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  min-height: 100vh;
+  padding-top: 1rem;
+  padding-bottom: 2.5rem;
+}
+.card { border-radius: 12px; }
+#alertArea .alert { margin-bottom: 1rem; }
+.navbar-brand { font-weight: 600; }
+footer { margin-top: 1.5rem; }
+.position-absolute { position: absolute; } /* used for show-password button */

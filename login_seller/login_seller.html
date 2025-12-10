@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Seller Login</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Page CSS -->
+  <link href="login_seller.css" rel="stylesheet">
+</head>
+<body>
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+    <div class="container">
+  <a class="navbar-brand" href="../index.html">Marketplace</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="../index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="../index.html#about">About</a></li>
+          <li class="nav-item"><a class="nav-link active" href="login_seller.html">Seller Login</a></li>
+          <li class="nav-item"><a class="nav-link" href="../loginBuyer/login_buyer.html">Buyer Login</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- MAIN -->
+  <main class="container">
+    <div class="row justify-content-center">
+      <div class="col-md-7 col-lg-6">
+        <div class="card mt-5 shadow-sm">
+          <div class="card-body p-4">
+            <h3 class="card-title mb-2">Seller Log In</h3>
+            <p class="text-muted small mb-3">Log in with the email you used during seller registration.</p>
+
+            <div id="alertArea"></div>
+
+            <!-- Login Form -->
+            <form id="sellerLoginForm" novalidate>
+              <div class="mb-3">
+                <label for="email" class="form-label">Email address</label>
+                <input id="email" type="email" class="form-control" placeholder="seller@example.com" required>
+              </div>
+
+              <div class="mb-3">
+                <label for="password" class="form-label">Password</label>
+                <input id="password" type="password" class="form-control" placeholder="password" required>
+              </div>
+
+              <div class="d-grid mb-2">
+                <button class="btn btn-success" type="submit">Log In as Seller</button>
+              </div>
+            </form>
+
+            <div class="text-center small">
+              <a href="../signInSeller/register_seller.html">Create seller account</a> ·
+              <a href="../loginBuyer/login_buyer.html">Buyer sign in</a>
+            </div>
+
+          </div>
+        </div>
+
+        <p class="text-center text-muted small mt-3">Demo only — localStorage-based authentication (not secure).</p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="mt-4 text-center small text-muted">© <span id="yr"></span> Marketplace — demo</footer>
+
+  <!-- Bootstrap bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Login logic -->
+  <script src="login_seller.js"></script>
+  <script>document.getElementById('yr').textContent = new Date().getFullYear();</script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+/* login_seller.css */
+body {
+  background: linear-gradient(180deg,#eef9f2,#ffffff);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  min-height: 100vh;
+  padding-top: 1rem;
+  padding-bottom: 2.5rem;
+}
+.card { border-radius: 12px; }
+#alertArea .alert { margin-bottom: 1rem; }
+.navbar-brand { font-weight: 600; }
+footer { margin-top: 1.5rem; }
